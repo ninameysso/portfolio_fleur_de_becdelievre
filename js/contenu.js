@@ -40,7 +40,7 @@ const PROJETS = [
       ["Rôle", "Metteure en scène, dramaturge et scénographe"],
       ["Cadre", "Atelier dramaturgie, Université Paris 8 (Musicologie)"],
       ["Direction pédagogique", "Carmelo Agnello"],
-      ["Spectacles", ["Des mots, des voix… (juin 2024)", "Corps à cœurs (juin 2026)"]],
+      ["Spectacles", ["Récits en scène : les dessous de la parole (2023)", "Des mots, des voix… (juin 2024)", "Corps à cœurs (juin 2026)"]],
       ["Années", "2023 – 2026"]
     ],
     pdf: null,                      // null = pas de bouton PDF pour ce projet
@@ -56,12 +56,13 @@ const PROJETS = [
     numero: "II",
     titre: "La Danse des morts",
     couleur: "bordeaux",
-    sousTitre: "Lorem ipsum dolor sit amet",
+    sousTitre: "Arthur Honegger",
     accroche: LOREM_COURT,
     texte: [LOREM_1, LOREM_2],
     citation: LOREM_CITATION,
     fiche: [
-      ["Œuvre", "La Danse des morts"],
+      ["Œuvre", "La Danse des morts, H. 131 : II. Danse des morts"],
+      ["Compositeur", "Arthur Honegger"],
       ["Format", "À compléter"],
       ["Rôle", "À compléter"],
       ["Année", "À compléter"]
