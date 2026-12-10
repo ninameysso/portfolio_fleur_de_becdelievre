@@ -6,11 +6,18 @@
   const nav = $("#onglets");
   const iconePdf = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>';
 
-  nav.innerHTML = PROJETS.map(p => `<a href="#${esc(p.id)}" data-id="${esc(p.id)}">${esc(p.titre)}</a>`).join("");
+  nav.innerHTML = PROJETS.map(p => `<a href="#${esc(p.id)}" data-id="${esc(p.id)}"><small>${esc(p.numero)}</small>${esc(p.titre)}</a>`).join("");
   const menuBtn = $(".menu-btn");
-  const menu = open => { document.body.classList.toggle("menu-ouvert", open); menuBtn.setAttribute("aria-expanded", open); };
-  menuBtn.addEventListener("click", () => menu(!document.body.classList.contains("menu-ouvert")));
-  nav.addEventListener("click", e => { if (e.target.closest("a")) menu(false); });
+  const menu = open => {
+    document.body.classList.toggle("menu-ouvert", open);
+    menuBtn.setAttribute("aria-expanded", String(open));
+    menuBtn.setAttribute("aria-label", open ? "Fermer le menu" : "Ouvrir le menu des projets");
+  };
+  document.addEventListener("click", e => {
+    if (e.target.closest(".menu-btn")) { e.preventDefault(); menu(!document.body.classList.contains("menu-ouvert")); }
+    else if (e.target.closest(".onglets a")) menu(false);
+  });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") menu(false); });
   if (SITE.contact) $("#pied-contact").innerHTML = `<span>Contact</span><a href="mailto:${esc(SITE.contact)}">${esc(SITE.contact)}</a>`;
 
   /* ---------- Accueil ---------- */
