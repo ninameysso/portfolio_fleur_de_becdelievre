@@ -174,10 +174,11 @@ main:focus{outline:none}
   .si-tactile{display:inline}
   .bande-corps{height:auto}
   .bande a{height:auto}
-  .bande-corps{padding-bottom:28px}
-  .bande-img{opacity:.55;filter:grayscale(.3)}
-  .bande-sous,.bande-texte,.bande-lien{opacity:1;transform:none}
-  .bande-texte{text-shadow:0 1px 12px rgba(0,0,0,.35)}
+  .bande-corps{padding-top:18px;padding-bottom:18px;align-items:center}
+  .bande-num{padding-top:0}
+  .bande-img{opacity:.5;filter:grayscale(.3)}
+  .bande-sous{opacity:1;transform:none;margin-top:4px;font-size:16px}
+  .bande-texte,.bande-lien{display:none}
 }
 
 /* ---------- Petits écrans ---------- */
