@@ -12,10 +12,6 @@
    • couleur : "vert" ou "bordeaux" (alternance comme dans le modèle).
    ===================================================================== */
 
-const LOREM_COURT = "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus.";
-const LOREM_1 = "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse lectus tortor, dignissim sit amet, adipiscing nec, ultricies sed, dolor. Cras elementum ultrices diam. Maecenas ligula massa, varius a, semper congue, euismod non, mi.";
-const LOREM_2 = "Proin porttitor, orci nec nonummy molestie, enim est eleifend mi, non fermentum diam nisl sit amet erat. Duis semper. Duis arcu massa, scelerisque vitae, consequat in, pretium a, enim. Pellentesque congue. Ut in risus volutpat libero pharetra tempor.";
-const LOREM_CITATION = "Lorem ipsum dolor sit amet, consectetur adipiscing.";
 
 const SITE = {
   nom: "Fleur de Becdelièvre",
@@ -33,9 +29,12 @@ const PROJETS = [
     titre: "Atelier Dramaturgique",
     couleur: "vert",
     sousTitre: "Université Paris 8",
-    accroche: LOREM_COURT,          // petit texte qui apparaît au survol sur l'accueil
-    texte: [LOREM_1, LOREM_2],      // paragraphes de la page projet
-    citation: LOREM_CITATION,
+    accroche: "Un atelier théorique et pratique, où un thème est porté à la scène chaque année : mise en scène, dramaturgie, lumière, scénographie et interprétation.", // petit texte qui apparaît au survol sur l'accueil
+    texte: [
+      "L’atelier propose un travail à la fois théorique et pratique à partir d’un thème qui est porté à la scène en fin d’année. Durant tout le processus, les participant·es sont invité·es à se poser la question de la présence du corps dans un espace spécifique qui est celui défini par le discours musical. Toute forme d’expression musicale, théâtrale, chorégraphique est prise en compte.",
+      "J’ai eu la possibilité de participer à l’élaboration d’un spectacle en occupant les fonctions suivantes : metteure en scène, dramaturge, éclairagiste, scénographe, interprète (chant, théâtre)."
+    ],
+    citation: "",
     fiche: [
       ["Rôle", "Metteure en scène, dramaturge et scénographe"],
       ["Cadre", "Atelier dramaturgie, Université Paris 8 (Musicologie)"],
@@ -57,13 +56,17 @@ const PROJETS = [
     titre: "La Danse des morts",
     couleur: "bordeaux",
     sousTitre: "Arthur Honegger",
-    accroche: LOREM_COURT,
-    texte: [LOREM_1, LOREM_2],
-    citation: LOREM_CITATION,
+    accroche: "Dans une église, un tourbillon infernal de voix et de danseurs : la mort s’y déplace comme un murmure d’étourneaux.",
+    texte: [
+      "Projet artistique dans le cadre du cours « Histoire dans la Musique et la Musique dans l’Histoire » de Clotilde Verwaerde à l’Université Paris 8.",
+      "La scène se passe dans une église, monument qui permet une spatialisation des voix et une proximité avec le spectateur. Il se dégage de cette œuvre un tourbillon infernal grâce à l’écriture musicale de l’orchestre et à l’écriture polyphonique du chœur.",
+      "Ce vertige est incarné par des danseurs, qui représentent la mort et des personnages du XXᵉ siècle. Pour la mort, celle-ci se déplace en groupe comme un murmure d’étourneaux. Il y a également des danses traditionnelles du Moyen Âge qui se transforment petit à petit en danses triviales inspirées de la chorégraphie du Sacre du printemps."
+    ],
+    citation: "La mort se déplace en groupe comme un murmure d’étourneaux.",
     fiche: [
       ["Œuvre", "La Danse des morts, H. 131 : II. Danse des morts"],
       ["Compositeur", "Arthur Honegger"],
-      ["Format", "À compléter"],
+      ["Cadre", "Cours de Clotilde Verwaerde, Université Paris 8"],
       ["Rôle", "À compléter"],
       ["Année", "À compléter"]
     ],
@@ -80,12 +83,16 @@ const PROJETS = [
     titre: "L’Elisir d’Amore",
     couleur: "vert",
     sousTitre: "Gaetano Donizetti",
-    accroche: LOREM_COURT,
-    texte: [LOREM_1, LOREM_2],
-    citation: LOREM_CITATION,
+    accroche: "L’Elisir d’Amore relu à la lumière de la Commedia dell’Arte : masques, contrastes et personnages au bord de la caricature.",
+    texte: [
+      "Projet artistique de fin de Licence de Musicologie à l’Université Paris 8.",
+      "La plupart des représentations de L’Elisir d’Amore représentent la campagne avec les bottes de paille et le soleil. Finalement, en lisant la genèse de cette œuvre, je me suis aperçue de la forte influence de la Commedia dell’Arte sur les personnages et sur l’histoire.",
+      "J’ai poussé cette réflexion jusqu’au bout. C’est une gageure, car il ne faut pas tomber dans la caricature, sinon l’empathie et l’identification du spectateur ne se feront pas. Mais nous pouvons jouer avec tous les contrastes que donne cette thématique : porter ou non un masque à certains moments, la caractérisation des personnages qui rend le moment comique, représentation ou non-représentation… Il y a une forte palette à explorer."
+    ],
+    citation: "Il y a une forte palette à explorer.",
     fiche: [
       ["Œuvre", "L’Elisir d’Amore, Donizetti"],
-      ["Format", "À compléter"],
+      ["Cadre", "Projet de fin de Licence de Musicologie, Université Paris 8"],
       ["Rôle", "À compléter"],
       ["Année", "À compléter"]
     ],
@@ -103,9 +110,11 @@ const PROJETS = [
     titre: "Don Giovanni",
     couleur: "bordeaux",
     sousTitre: "Wolfgang Amadeus Mozart",
-    accroche: LOREM_COURT,
-    texte: [LOREM_1, LOREM_2],
-    citation: LOREM_CITATION,
+    accroche: "Assister à la création de la mise en scène : dramaturgie, chorégraphies et direction d’acteurs aux côtés du metteur en scène.",
+    texte: [
+      "Assister à la création de la mise en scène et collaborer avec le metteur en scène sur la dramaturgie, les chorégraphies et la direction d’acteurs."
+    ],
+    citation: "",
     fiche: [
       ["Œuvre", "Don Giovanni, W. A. Mozart"],
       ["Rôle", "Assistante metteur en scène"],
@@ -128,9 +137,14 @@ const PROJETS = [
     titre: "L’Enlèvement au Sérail",
     couleur: "vert",
     sousTitre: "Wolfgang Amadeus Mozart",
-    accroche: LOREM_COURT,
-    texte: [LOREM_1, LOREM_2],
-    citation: LOREM_CITATION,
+    accroche: "Un sérail fantasmé, souvenir du Pacha Selim : une comédie de cages légères, entre opéra bouffe et opéra seria.",
+    texte: [
+      "Collaboration avec le metteur en scène sur l’adaptation des dialogues en français. Assister sur la direction d’acteurs dans les parties parlées et chantées.",
+      "Tout l’opéra est une réminiscence de ce que le Pacha Selim a vécu avec Konstanze. C’est une mise en scène fondée autour de ce personnage, qui est le seul à ne pas chanter dans l’opéra. Nous avons insisté sur le jeu d’acteur et l’évolution des sentiments du personnage.",
+      "Pour le décor, nous avons eu l’idée du souvenir : le sérail est fantasmé, comme on l’imaginait au XVIIIᵉ siècle. C’est une prison, mais nous avons joué sur le thème du rêve en faisant des cages en moucharabieh, donc légères et avec des transparences.",
+      "Nous avons traité cet opéra comme une comédie, dans les dialogues et les chorégraphies, avec le contraste entre les personnages de l’opéra bouffe (Pedrillo, Blondchen, Osmin) et ceux de l’opéra seria (Konstanze et Belmonte)."
+    ],
+    citation: "Tout l’opéra est une réminiscence de ce que le Pacha Selim a vécu avec Konstanze.",
     fiche: [
       ["Œuvre", "Die Entführung aus dem Serail, W. A. Mozart"],
       ["Rôle", "Assistante metteur en scène"],
